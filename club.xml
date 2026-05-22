@@ -1,0 +1,50 @@
+<club xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" nom="Info_Tech" xsi:noNamespaceSchemaLocation="club.xsd">
+    <categories>
+        <categorie id="C1" libelle="Intelligence Artificielle"/>
+        <categorie id="C2" libelle="Développement Web"/>
+        <categorie id="C3" libelle="Sécurité Informatique"/>
+    </categories>
+
+    <membres>
+        <membre id="M001"><nom>Hamidi</nom><prenom>Riad</prenom><email>riad@example.com</email></membre>
+        <membre id="M002"><nom>Benali</nom><prenom>Ahmed</prenom><email>ahmed@example.com</email></membre>
+        <membre id="M003"><nom>Saidi</nom><prenom>Amira</prenom><email>amira@example.com</email></membre>
+    </membres>
+
+    <concours>
+        <concours id="CO1">
+            <titre>Concours IA — Printemps 2025</titre>
+            <date>2026-09-05</date>
+            <categorieRef>C1</categorieRef>
+            <coefficient>1.5</coefficient>
+            <participants>
+                <participant membreRef="M001">
+                    <complexite>70</complexite>
+                    <tempsExecution>150</tempsExecution>
+                </participant>
+                <participant membreRef="M002">
+                    <complexite>85</complexite>
+                    <tempsExecution>120</tempsExecution>
+                </participant>
+                <participant membreRef="M003">
+                    <complexite>90</complexite>
+                    <tempsExecution>110</tempsExecution>
+                </participant>
+            </participants>
+        </concours>
+        <concours id="CO2">
+            <titre>Hackathon WebDev 2026</titre>
+            <date>2026-06-10</date>
+            <categorieRef>C2</categorieRef>
+            <coefficient>1.2</coefficient>
+            <participants/>
+        </concours>
+        <concours id="CO3">
+            <titre>CTF Security Challenge</titre>
+            <date>2026-05-20</date>
+            <categorieRef>C3</categorieRef>
+            <coefficient>1.8</coefficient>
+            <participants/>
+        </concours>
+    </concours>
+</club>

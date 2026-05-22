@@ -1,0 +1,274 @@
+:root {
+    --bg-primary: #1e1e2f;
+    --bg-secondary: #27293d;
+    --text-main: #ffffff;
+    --text-muted: #a9a9b9;
+    --accent-purple: #e14eca;
+    --accent-blue: #1f8ef1;
+    --accent-green: #00f2c4;
+    --accent-danger: #fd5d93;
+    --accent-warning: #ff8d72;
+    --border-color: #344675;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+}
+
+.admin-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* القائمة الجانبية المستوحاة من تصاميم الـ Premium Dashboards */
+.sidebar {
+    width: 260px;
+    background: linear-gradient(0deg, #ba54f5 0%, #e14eca 100%);
+    padding: 25px 20px;
+    box-shadow: 0 10px 30px 0 rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 12px;
+}
+
+.sidebar ul li a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    display: block;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    padding-right: 28px;
+}
+
+/* المنطقة الرئيسية */
+.admin-main {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.main-header {
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 20px;
+}
+
+.main-header h1 {
+    font-size: 2rem;
+    margin: 0 0 8px 0;
+    font-weight: 300;
+}
+
+.main-header p {
+    color: var(--text-muted);
+    margin: 0;
+}
+
+/* شبكة الإحصائيات الفخمة */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background-color: var(--bg-secondary);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 1px 20px 0 rgba(0,0,0,0.1);
+    border-left: 5px solid transparent;
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card.blue { border-left-color: var(--accent-blue); }
+.stat-card.purple { border-left-color: var(--accent-purple); }
+.stat-card.green { border-left-color: var(--accent-green); }
+
+.stat-card h3 {
+    margin: 0 0 15px 0;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+}
+
+.stat-card .number {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+/* النوافذ والبطاقات الثابتة للنماذج والجداول */
+.card {
+    background-color: var(--bg-secondary);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 1px 20px 0 rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+.card h2 {
+    font-size: 1.3rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-weight: 400;
+    color: var(--text-main);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 12px;
+}
+
+/* استمارات إدخال البيانات المحدثة */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-main);
+    box-sizing: border-box;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--accent-purple);
+}
+
+/* تصميم الجداول العصري والمريح للعين */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table th {
+    text-align: right;
+    padding: 15px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.admin-table td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(52, 70, 117, 0.4);
+    font-size: 0.95rem;
+}
+
+.admin-table tr:hover {
+    background-color: rgba(255,255,255,0.02);
+}
+
+/* أزرار الإجراءات التفاعلية */
+.btn {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, var(--accent-green) 0%, #00bc96 100%);
+    color: #2b2b2b;
+}
+
+.btn-success:hover {
+    box-shadow: 0 4px 15px rgba(0, 242, 196, 0.4);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, var(--accent-danger) 0%, #d33d70 100%);
+    color: white;
+}
+
+.btn-danger:hover {
+    box-shadow: 0 4px 15px rgba(253, 93, 147, 0.4);
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, var(--accent-warning) 0%, #e67e22 100%);
+    color: white;
+}
+
+.btn-warning:hover {
+    box-shadow: 0 4px 15px rgba(255, 141, 114, 0.4);
+}
+
+/* الإشعارات ورسائل النجاح والخطأ */
+.alert {
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+.alert-success { background-color: rgba(0, 242, 196, 0.2); color: var(--accent-green); border: 1px solid var(--accent-green); }
+.alert-danger { background-color: rgba(253, 93, 147, 0.2); color: var(--accent-danger); border: 1px solid var(--accent-danger); }
+
+code {
+    background-color: var(--bg-primary);
+    color: var(--accent-blue);
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+}
